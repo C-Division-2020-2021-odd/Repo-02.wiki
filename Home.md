@@ -16,3 +16,9 @@ The term dispenser typically imply a machine or container which is designed to r
 1. IN 4007 Diode
 1. Aquarium Tubing
 1. Liquid Soap
+
+# Application of dispensing machine
+1.It is used for using an sanitizers
+2.It is used to apply colgate paste on brush.
+3.It is used for manufacturing semi solid pastes in industries at a large scale.
+ 
