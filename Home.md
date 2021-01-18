@@ -9,5 +9,10 @@ The term dispenser typically imply a machine or container which is designed to r
 
 ![3](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPTKb-4tp5G1J-FLwKAsbj146A7oxOyfVLvg&usqp=CAU)
 
-![4](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Colgate_Toothpaste_Pump_Dispenser.jpg/175px-Colgate_Toothpaste_Pump_Dispenser.jpg)
-## History
+### Components
+1. Proximity Sensor
+1. DC Water Pump
+1. Tip 32 PNP Transistor
+1. IN 4007 Diode
+1. Aquarium Tubing
+1. Liquid Soap
