@@ -19,4 +19,11 @@ Requirements
  |2.|No of operations         |The machine should work fine for at least 8 to 10 attempts|
  |3.|Cost                     |	Machine should be built with minimum budget|
  |4.|No of bottle to be capped|	The machine should cap two bottles per minute|
+
+#  Identifying Client's Objectives
+  |Sl.no|Objectives|
+  |-----|----------|
+  |1.   |Machine should be Semi-automatic|
+  |2.   |Machine should be portable|
+  |3.   |Machine should be User-friendly|
  
