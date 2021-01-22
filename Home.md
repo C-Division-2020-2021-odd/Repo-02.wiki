@@ -1,4 +1,9 @@
 #  AUTOMATIC GLUE DISPENSING MACHINE
+## Need Statement
+### A private courier services wants to speed up the process of glueing their envelops in their work. So in order to speed up they wish to get a automatic glue dispenser.
+
+
+
 ## Question and answer
 Table 1: Questions and answers
 |Sl.no|Questions|Answers|Objective/Constraints/Functions|
