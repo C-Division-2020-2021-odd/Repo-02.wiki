@@ -16,6 +16,7 @@ Table 1: Questions and answers
 |6.|What should be the size of envelope?|Dimensions  :3.5inch*8.5inch|Constraint|
 |7.|Should the machine be user friendly?|Yes|Objective|
 |8.|What should be the estimated cost?|Within Rs.2500|Constraint|
+|9.|What are the other features that are expected?|It should indicate process completion and should sense the envelope|Function
 
 Requirements 
  |Sl.no|Observation from surveys|Requirements|
