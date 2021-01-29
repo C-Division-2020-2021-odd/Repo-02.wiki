@@ -48,8 +48,3 @@ Design a semi automatic glue dispensing machine which is able todo its process a
 |5|Should work atleat 8 attempts|
 |6|Should work for 3hrs daily|
 
-
-# Problem definition version 1.2 :-
-
-Design a glue dispensing  machine, which is able to do accurate and hygienic capping process, it should be portable and user friendly .Machine must not exceed the volume of 5 cubic feets, budget to build should not exceed Rs. 4000and it should work for 3 hours continuously.
- 
