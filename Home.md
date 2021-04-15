@@ -3,9 +3,9 @@
 ## AUTOMATIC GLUE DISPENSER
 
 
-## TEAM MEMBERS
-### 1.SATISH
+## Tejas MEMBERS
+### 1.Tejas
 ### 2.ABHISHEK RASOTRA
-### 3.TEJAS
+### 3.Satish
 
 
